@@ -86,6 +86,19 @@ Rationale:
   coordinated PR, and the digest-pinned bases + Dependabot + Trivy gate keep
   patches flowing in the meantime.
 
+## `mysql2` pinned through `overrides`
+
+`mysql2` is not a dependency of ours: it arrives only through the `prisma` CLI
+package, and every service uses PostgreSQL. Prisma 7.10.1 asks for exactly
+`mysql2@3.24.4`, which GHSA-f763-mv98-7rv9 (high) covers, and the fix npm
+suggests is the Prisma 8 major. The seven services that use Prisma pin
+`"mysql2": "3.26.1"` in `overrides` instead.
+
+**Remove the pin** once the Prisma version we use asks for `mysql2` 3.25.0 or
+later. Move `prisma`, `@prisma/client` and `@prisma/adapter-pg` to a new major
+together: Dependabot's PR for this alert bumped only the CLI, and
+`prisma generate` failed on install.
+
 ## Known-behind dev tooling (no action)
 
 `eslint` 9 (vs 10) and `typescript` 6 (vs 7) are dev-only and gated by
