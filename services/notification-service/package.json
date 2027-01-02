@@ -43,10 +43,10 @@
     "@types/node": "26.6.6",
     "@types/nodemailer": "^8.0.1",
     "@types/pg": "8.23.1",
-    "@vitest/coverage-v8": "^4.1.9",
+    "@vitest/coverage-v8": "^4.1.12",
     "tsx": "^4.23.15",
     "typescript": "7.0.2",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "@hono/node-server": "^2.1.11",

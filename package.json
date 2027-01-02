@@ -43,7 +43,7 @@
     "@types/node": "26.6.6",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
-    "@vitest/coverage-v8": "^4.1.9",
+    "@vitest/coverage-v8": "^4.1.12",
     "axe-core": "^4.14.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.5",
@@ -53,12 +53,12 @@
     "lefthook": "^2.2.2",
     "tailwindcss": "^4",
     "typescript": "6.0.3",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "postcss": "^8.5.10",
     "@hono/node-server": "^2.1.11",
-    "glob": "^14.0.6",
+    "glob": "^15.0.14",
     "fast-uri": "^3.1.9",
     "source-map-js": "^1.2.2"
   }
